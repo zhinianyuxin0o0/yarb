@@ -1,59 +1,47 @@
-# 每日安全资讯（2026-12-06）
+# 每日安全资讯（2026-12-07）
 
 - Recent Commits to cve:main
-  - [Update Sat Dec  5 15:57:11 UTC 2026](https://github.com/trickest/cve/commit/288f7df7f925a8fbe133574c35b78e0c1817b895)
-- Der Flounder
-  - [Funding Future You now available on Amazon for Kindle and in paperback](https://derflounder.wordpress.com/2026/12/05/funding-future-you-now-available-on-amazon-for-kindle-and-in-paperback/)
-- 博客
-  - [《三国志》全部篇末”评曰”全录](https://dyrnq.com/%e4%b8%89%e5%9b%bd%e5%bf%97%e7%af%87%e6%9c%ab%e8%af%84%e6%9b%b0/)
-  - [桐木韩家](https://dyrnq.com/%e6%a1%90%e6%9c%a8%e9%9f%a9%e5%ae%b6/)
-  - [特色地名](https://dyrnq.com/%e7%89%b9%e8%89%b2%e5%9c%b0%e5%90%8d/)
-  - [带口和带门的地名](https://dyrnq.com/%e5%8f%a3%e5%92%8c%e9%97%a8/)
-- InfoSec Write-ups - Medium
-  - [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4)
-  - [Exploiting a File Upload Race Condition to Execute a Web Shell](https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4)
-  - [OTP Bypass Techniques Every Bug Hunter Should Know](https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4)
-- Bug Bounty in InfoSec Write-ups on Medium
-  - [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d--bug_bounty)
+  - [Update Sun Dec  6 16:27:32 UTC 2026](https://github.com/trickest/cve/commit/5298f17a213d1717a6956ef76a5c74e27942f036)
 - Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!
-  - [ForumPentest](https://kitploit.com/en/tools/github/lukasz-rybak/forumpentest)
-  - [joomla-cve](https://kitploit.com/en/tools/github/lukasz-rybak/joomla-cve)
-  - [playwright-blocker](https://kitploit.com/en/tools/github/d4vinci/playwright-blocker)
-  - [frida v17.31.0](https://kitploit.com/en/posts/frida-ba3338e7b7a02ece)
-  - [win32k-hook](https://kitploit.com/en/tools/github/gmh5225/win32k-hook)
-  - [bitchat v2.1.3](https://kitploit.com/en/posts/bitchat-5f9101cc3452961c)
-  - [rustdesk v1.5.4](https://kitploit.com/en/posts/rustdesk-33628138153dea46)
-  - [bettercap — Updated!](https://kitploit.com/en/posts/bettercap-6377174eef2feb50)
-  - [nuclei — Updated!](https://kitploit.com/en/posts/nuclei-3e783442f8377d6c)
-- Didier Stevens
-  - [Trinitite](https://blog.didierstevens.com/2026/12/05/trinitite/)
-- Hexacorn
-  - [Anti-AI tricks, Part 4](https://www.hexacorn.com/blog/2026/12/05/anti-ai-tricks-part-4/)
-- 黑海洋 - AI工具与技术教程｜免费资源与开发实战
-  - [Qwen4-35B-A3B 本地部署完整指南：百万上下文、多模态](https://blog.upx8.com/Qwen4-35B-A3B)
-  - [3GB 显存跑满血 MiniMax H3？h3-ncnn-vulkan 本地生成有声视频教程](https://blog.upx8.com/3GB-MiniMax-H3-h3-ncnn-vulkan)
+  - [KittyLoader](https://kitploit.com/en/tools/github/plumotter/kittyloader)
+  - [bla bla-agents-3.8.1](https://kitploit.com/en/posts/bla-f02ca403a98dd1a0)
+  - [Beacon](https://kitploit.com/en/tools/gitlab/roxanne_ardary/beacon)
+  - [CubeSandbox — Updated!](https://kitploit.com/en/posts/cubesandbox-1e37da668be3b3c1)
+  - [wBlock v4.0.0](https://kitploit.com/en/posts/wblock-f3815124a183cd1b)
+  - [lamda v10.15](https://kitploit.com/en/posts/lamda-1fa7979754b724b8)
+  - [smolvm v1.39.5](https://kitploit.com/en/posts/smolvm-a896093f6798c5ad)
+  - [sentinai-guardian](https://kitploit.com/en/tools/gitlab/malwar77/sentinai-guardian)
+  - [Zero-Breach-Toolkit v3.0.4](https://kitploit.com/en/posts/zero-breach-toolkit-23e0c89e363c8151)
+- CCC Event Blog
+  - [Die Kursbuchdruckerei vermeldet: Der Fahrplan zum 40C3 steht!](https://events.ccc.de/2026/12/06/die-kursbuchdruckerei-vermeldet-der-fahrplan-zum-40c3-steht/)
+- rtl-sdr.com
+  - [libmirisdr-6: An Open-Source libusb Driver for All SDRplay RSPs Without the Proprietary API Service](https://www.rtl-sdr.com/libmirisdr-6-an-open-source-libusb-driver-for-all-sdrplay-rsps-without-the-proprietary-api-service/)
+  - [Airwaves: An Open-Source RTL-SDR Receiver with Full Screen Reader Support for Blind and Low Vision Users](https://www.rtl-sdr.com/airwaves-an-open-source-rtl-sdr-receiver-with-full-screen-reader-support-for-blind-and-low-vision-users/)
+  - [airframes-mcp: Query Airframes.io ACARS, VDL2 and HFDL Data with Claude, ChatGPT or Grok in Plain English](https://www.rtl-sdr.com/airframes-mcp-query-airframes-io-acars-vdl2-and-hfdl-data-with-claude-chatgpt-or-grok-in-plain-english/)
+  - [CiArpeConnect 2.2: A Windows Decoder Suite for the SDRplay RSPdx Adds VHF/UHF Decoders and Experimental RTL-SDR Support](https://www.rtl-sdr.com/ciarpeconnect-2-2-a-windows-decoder-suite-for-the-sdrplay-rspdx-adds-vhf-uhf-decoders-and-experimental-rtl-sdr-support/)
 - 奇客Solidot–传递最新科技情报
-  - [比特币币值跌至 4.1 万美元左右](https://www.solidot.org/story?sid=86088)
-  - [天问二号完成首次小行星采样](https://www.solidot.org/story?sid=86087)
-  - [加州居民有权要求与大公司的真人客服对话](https://www.solidot.org/story?sid=86086)
-  - [椭圆曲线加密标准 ECC P-256 确认存在弱点](https://www.solidot.org/story?sid=86085)
-  - [Meta 允许美国青少年退出 Instagram 算法推荐信息流](https://www.solidot.org/story?sid=86084)
+  - [ESA 寻求启动自己的载人航天计划](https://www.solidot.org/story?sid=86091)
+  - [考古学家称发现亚历山大大帝的陵墓](https://www.solidot.org/story?sid=86090)
+  - [Linux 5.x 系列内核终止支持](https://www.solidot.org/story?sid=86089)
 - 黑鸟
-  - [二手5G路由器到手竟自带陌生人的Tailscale后门](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190247&idx=1&sn=762762c6bfb166e7093c204857461d66)
-- 极客公园
-  - [IF 2027 第一日「高光」时刻](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118258&idx=1&sn=ff83073777fd5e0d53f2b6cb03d9f6cc)
-  - [刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118192&idx=1&sn=dbda834f080128c18a14c5f07506f1d1)
-  - [用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118142&idx=1&sn=b68bd1a82439d2f6c970ca229fb79a0d)
-- 安全分析与研究
-  - [工具输出注入检测与净化](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497358&idx=1&sn=58dbeeb1056d342f3211f9904d7611bc)
+  - [比特币加密体系为何依然安全](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190259&idx=1&sn=bee02dc8c0a6b4d5881ee855b15111a0)
+- 我的安全视界观
+  - [AI渗透：新手怎么用AI做渗透？](https://mp.weixin.qq.com/s?__biz=MzI3Njk2OTIzOQ==&mid=2247488329&idx=1&sn=f8dcd57d2a9d3843d12af81afa2d5de0)
 - 青衣十三楼飞花堂
-  - [中学阶段待定系数法求斐波那契数列通项公式](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490124&idx=1&sn=76755db5cb60591eaa2ab4d80c54d3a9)
-- 看雪学苑
-  - [30小时玩转 CTF！名校冠军讲师带队，多校多企业采购](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625169&idx=2&sn=aee56d52df26b0c7fc341316479967be)
-  - [七神分析之还原篇](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625169&idx=1&sn=ed82d01c5e3d7d745cd8223f37aa7edb)
+  - [NSFOCUS旧友记--没有红阳这顿饭，这个家得散](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490130&idx=1&sn=0ae8f2cf91b6998a6ff4d58147e12e02)
+- 赵武的自留地
+  - [AI网络攻防的拐点已经到来](https://mp.weixin.qq.com/s?__biz=MjM5NDQ5NjM5NQ==&mid=2651626512&idx=1&sn=733ebbd5d1b8cf3d44420c099ac53f6b)
+- 安全分析与研究
+  - [多模态注入跨通道攻击面分析](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497359&idx=1&sn=bbe7f63ecc5d5181efe588524fe054ed)
 - 安全圈
-  - [【安全圈】NSA一句AI警告，谷歌Mozilla弃用P-256：半数证书要换代](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080216&idx=3&sn=359cc11d57de5395cc652eee165a7ab1)
-  - [【安全圈】Roblox反作弊注入资源管理器 外挂警告被标成系统通知](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080216&idx=2&sn=d79a15eb258766695db6938e5a6bdb47)
-  - [【安全圈】量子恐慌先击穿币圈：比特币单日跌近20%，53万人爆仓](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080216&idx=1&sn=aa0b2f1c19e1fcd6c3e1c5d66a024d85)
+  - [【安全圈】谷歌反重力新增支持港澳，港区订阅可直接用](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080235&idx=3&sn=3cadaefc2f5e7a33e198408b04d97ad2)
+  - [【安全圈】6亿条AI假数据守株待兔，漏洞网站专钓黑产](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080235&idx=2&sn=1f36ab5f877c5bdadd08a3312ddfeac1)
+  - [【安全圈】Chrome明年3月起不再信任P-256证书，海量网站需换证](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080235&idx=1&sn=56140e0ac72b77ffd6a19547ae4dca1c)
 - 安全行者老霍
-  - [Anthropic 搭建蜜罐，测试 AI 智能体是否会突破沙箱](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487038&idx=1&sn=033b378e511a4fdc63ed25269eb50b73)
+  - [AI 网络防火墙：为什么传统安全必须进化](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487049&idx=1&sn=259d0620077b750a026f25a8791cbaf3)
+- 极客公园
+  - [IF 2027 次日高光：未来就在新产品里](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118312&idx=1&sn=a777b199ee2d567cf38f7f516c023f3e)
+  - [当好产品开始懂得「分寸感」：2026 年度极客最爱好物](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118292&idx=1&sn=8fce8b3e5c7e3007468855850742ad48)
+- 丁爸 情报分析师的工具箱
+  - [【资源】一些情报相关网站汇总](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158154&idx=2&sn=08a6a6148595020ded8d8285a3effb32)
+  - [【开源报告】越南情报机构深度调研报告](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158154&idx=1&sn=4e97d2f40283465138fb9ac85317386f)
