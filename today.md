@@ -1,55 +1,61 @@
-# 每日安全资讯（2026-12-13）
+# 每日安全资讯（2026-12-14）
 
-- Recent Commits to cve:main
-  - [Update Sat Dec 12 15:41:52 UTC 2026](https://github.com/trickest/cve/commit/3e702442c2e85746e99131a98586a0b0894564b0)
 - Armin Ronacher's Thoughts and Writings
-  - [Debugging Routers](https://lucumr.pocoo.org/2026/12/12/debugging-routers/)
+  - [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
+- InfoSec Write-ups - Medium
+  - [I Found a Full ChromeOS VM Escape In Google and Got $5,000.](https://infosecwriteups.com/i-found-a-full-chromeos-vm-escape-in-google-and-got-5-000-0527ec7104b1?source=rss----7b722bfd1b8d---4)
+  - [1.5 Million Government-Issued IDs, Exposed in Public Files](https://infosecwriteups.com/how-i-found-millions-of-shareholder-records-exposed-on-corporate-websites-7022e461dbd8?source=rss----7b722bfd1b8d---4)
+  - [OAuth Redirect URI Manipulation via X-Forwarded-Host Injection](https://infosecwriteups.com/oauth-redirect-uri-manipulation-via-x-forwarded-host-injection-8900a5cc1522?source=rss----7b722bfd1b8d---4)
+  - [How I Gather Intelligence Using Just an Email Address | The Power of HUMINT](https://infosecwriteups.com/how-i-gather-intelligence-using-just-an-email-address-the-power-of-humint-50fa2f507467?source=rss----7b722bfd1b8d---4)
+  - [CVE-2025–29927: Authentication Bypass on KOMDIGI Subdomain](https://infosecwriteups.com/cve-2025-29927-authentication-bypass-on-komdigi-subdomain-3a640a3fedfc?source=rss----7b722bfd1b8d---4)
+  - [TryHackMe Advent of Cyber 2026 Day 10 : Let Myself In](https://infosecwriteups.com/tryhackme-advent-of-cyber-2026-day-10-let-myself-in-72778b0a413d?source=rss----7b722bfd1b8d---4)
+  - [Arasaka: Active Directory Enumeration & Privilege Escalation (HackSmarter)](https://infosecwriteups.com/arasaka-active-directory-enumeration-privilege-escalation-hacksmarter-5e186a14a47d?source=rss----7b722bfd1b8d---4)
+  - [CVE-2026–111497: How an 8-Byte Buffer Put .NET Applications at Risk](https://infosecwriteups.com/cve-2026-111497-how-an-8-byte-buffer-put-net-applications-at-risk-5176acb69312?source=rss----7b722bfd1b8d---4)
+  - [PivotSmarter: Windows Network Pivoting with Chisel (HackSmarter)](https://infosecwriteups.com/pivotsmarter-windows-network-pivoting-with-chisel-hacksmarter-d9290b74c9c8?source=rss----7b722bfd1b8d---4)
+  - [TryHackMe Advent of Cyber 2026 Day 12 : Last Cookie Standing](https://infosecwriteups.com/advent-of-cyber-2026-day-12-last-cookie-standing-3a995446fe65?source=rss----7b722bfd1b8d---4)
+- Recent Commits to cve:main
+  - [Update Sun Dec 13 16:32:58 UTC 2026](https://github.com/trickest/cve/commit/89c758224959604ed1dbd2f9aee82b9e94e6074d)
 - 博客
-  - [永贞革新对比小元祐](https://dyrnq.com/%e6%b0%b8%e8%b4%9e%e9%9d%a9%e6%96%b0%e5%af%b9%e6%af%94%e5%b0%8f%e5%85%83%e7%a5%90/)
-  - [systemd linger](https://dyrnq.com/systemd-linger/)
-  - [唐朝的十二卫和神策军](https://dyrnq.com/%e5%94%90%e6%9c%9d%e7%9a%84%e5%8d%81%e4%ba%8c%e5%8d%ab%e5%92%8c%e7%a5%9e%e7%ad%96%e5%86%9b/)
-  - [唐朝的折冲都尉和节度使](https://dyrnq.com/%e5%94%90%e6%9c%9d%e7%9a%84%e6%8a%98%e5%86%b2%e9%83%bd%e5%b0%89%e5%92%8c%e8%8a%82%e5%ba%a6%e4%bd%bf/)
-- 嘶吼 RoarTalk – 网络安全行业综合服务平台,4hou.com
-  - [AI时代商业窃密 | 先从OpenAI高管会议室开始](https://www.4hou.com/posts/Mg8G)
-  - [Ledger硬件钱包事件 | 悄然伸向Web3圈的黑手](https://www.4hou.com/posts/DrkK)
-  - [白宫收缴了从中国返程记者的手机](https://www.4hou.com/posts/Rn6E)
-  - [重磅 | 24~48GHz 高频检测是伪命题？](https://www.4hou.com/posts/AoDl)
-- Microsoft Security Blog
-  - [Beyond patching: Protecting your business against AI-enabled attacks like ARTEX](https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/)
+  - [Linux noprefixroute](https://dyrnq.com/linux-noprefixroute/)
+  - [经义诗赋](https://dyrnq.com/%e7%bb%8f%e4%b9%89%e8%af%97%e8%b5%8b/)
+  - [士当以器识为先，一号为文人，无足观矣。](https://dyrnq.com/%e5%a3%ab%e5%bd%93%e4%bb%a5%e5%99%a8%e8%af%86%e4%b8%ba%e5%85%88%ef%bc%8c%e4%b8%80%e5%8f%b7%e4%b8%ba%e6%96%87%e4%ba%ba%ef%bc%8c%e6%97%a0%e8%b6%b3%e8%a7%82%e7%9f%a3%e3%80%82/)
+- Bug Bounty in InfoSec Write-ups on Medium
+  - [CVE-2025–29927: Authentication Bypass on KOMDIGI Subdomain](https://infosecwriteups.com/cve-2025-29927-authentication-bypass-on-komdigi-subdomain-3a640a3fedfc?source=rss----7b722bfd1b8d--bug_bounty)
 - Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!
-  - [ieye](https://kitploit.com/en/tools/gitlab/ieye-oss/ieye)
-  - [egron](https://kitploit.com/en/tools/github/azzurriii/egron)
-  - [wp-cobacoba](https://kitploit.com/en/tools/github/luciaxct/wp-cobacoba)
-  - [53R3N17Y](https://kitploit.com/en/tools/github/opiniondealer/53r3n17y)
-  - [witchcraft_fex](https://kitploit.com/en/tools/github/cosmic-zip/witchcraft_fex)
-  - [stackurity](https://kitploit.com/en/tools/github/stackurity/stackurity)
-  - [sdns](https://kitploit.com/en/tools/github/semihalev/sdns)
-- MaskRay
-  - [Cheap patches, expensive review](https://maskray.me/blog/cheap-patches-expensive-review)
-- PortSwigger Research
-  - [Pwned as intended: weaponizing documentation at scale](https://portswigger.net/research/pwned-as-intended)
+  - [hermes-agent canary.20261213T065224Z-v1.0.3](https://kitploit.com/en/posts/hermes-agent-535aba3b558c9a97)
+  - [deadair](https://kitploit.com/en/tools/github/alephnull-sh/deadair)
+  - [all-uncensored-ai](https://kitploit.com/en/tools/github/51bodila/all-uncensored-ai)
+  - [libtomcrypt](https://kitploit.com/en/tools/github/libtom/libtomcrypt)
+  - [vphone-cli v2.20.0](https://kitploit.com/en/posts/vphone-cli-6d911db0955614b1)
+  - [Plumb](https://kitploit.com/en/tools/github/exploit-garbage/plumb)
+  - [ARTEX — Updated!](https://kitploit.com/en/posts/artex-da5ada12b919777e)
+  - [open-suite v20261213-025245](https://kitploit.com/en/posts/open-suite-a189041109488a3f)
+  - [radare2 — Updated!](https://kitploit.com/en/posts/radare2-44e86b0fb9fb4508)
+  - [webscaudit](https://kitploit.com/en/tools/gitlab/thecyberseb/webscaudit)
 - 奇客Solidot–传递最新科技情报
-  - [德州拟建数据中心项目大部分未找到客户](https://www.solidot.org/story?sid=86153)
-  - [OpenWrt 项目缩短稳定版本的支持时间](https://www.solidot.org/story?sid=86152)
-  - [捷克政府因网络攻击关闭 IT 系统](https://www.solidot.org/story?sid=86151)
-  - [在音乐节上蚊子对缺少责任感的人更感兴趣](https://www.solidot.org/story?sid=86150)
-  - [科学家揭示灯塔水母返老还童的秘密](https://www.solidot.org/story?sid=86149)
+  - [当遇到无法解决的问题时狗比猫更早寻求人类的帮助](https://www.solidot.org/story?sid=86156)
+  - [家里的生态系统](https://www.solidot.org/story?sid=86155)
+  - [OpenAI 发布扩展黎曼猜想证明](https://www.solidot.org/story?sid=86154)
 - 黑鸟
-  - [上架过App Store的间谍软件：UltraMob与三家同姓的意大利公司](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190367&idx=1&sn=94ec86062030d65c0838c59ed8746ee4)
-- 看雪学苑
-  - [基于 AST 的 ob 混淆还原思路：以 acw_xx__v2 为例](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625253&idx=2&sn=a7f26683f9955c81bf4963e726a5079e)
-- 安全分析与研究
-  - [AIDR理论根基——从Protect IT到Protect AI的安全范式演进](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497369&idx=1&sn=c9b2ced180ed5c16ba1f139571172a76)
+  - [AI 成了黑产帮凶：远控木马调用 Gemini 完成手机提权](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190382&idx=1&sn=bc4594d9f9f24d9011db52a7c510de25)
 - 天黑说嘿话
-  - [英国三大建材商宕机：供应链攻击复盘](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486465&idx=1&sn=ea4dba58749497b17b316f05b547a7c6)
-- 丁爸 情报分析师的工具箱
-  - [【开源报告】全球开源情报24小时最新动态简报](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158175&idx=1&sn=b2d0ddc65d1d12f7aabd219898cd23c2)
-- 极客公园
-  - [鸿蒙破亿之后：让开发者把生意做下去](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118880&idx=1&sn=bc360de611f557cd762368f112a01adf)
-  - [GPT-6.3 Astra发布，解锁音频理解；央视曝光 AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118870&idx=1&sn=e13ffa1435c7aa09212367873cdaed13)
-- 吴鲁加
-  - [AI证明了黎曼猜想，人还剩什么？｜蒋昌建 × 陈楸帆](https://mp.weixin.qq.com/s?__biz=Mzg5NDY4ODM1MA==&mid=2247486370&idx=1&sn=90a6dbf05636c1786b76048f4240d9eb)
+  - [AiSOC：可审计的开源 AI 安全运营中心](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486470&idx=1&sn=bb5bdf5d3dc2f13b11d196b045a0afee)
+  - [英国三大建材商宕机：供应链攻击复盘](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486476&idx=1&sn=0214e411552a2935a119dcae5d711fcd)
+- 青衣十三楼飞花堂
+  - [周恩来与首都工作组](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490148&idx=1&sn=b6ce25639d4a0762806dd2243c492541)
+- 安全研究GoSSIP
+  - [哈马德·本·哈利法大学（卡塔尔）｜生成式 AI 安全方向招收全奖博士及博士后](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502705&idx=1&sn=fe487db677d64c39b58720f195f43064)
+- 安全分析与研究
+  - [AIDR能力体系——六层模型与八平面架构深度解析](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497373&idx=1&sn=2cd194805414c53669def4ce81ef4533)
 - 安全圈
-  - [【安全圈】三星云办公系统被“跳板”攻击，数千份内部 Office 文件疑遭泄露](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080315&idx=3&sn=1f736ee5977227205e97cb24c143827c)
-  - [【安全圈】FBI遭黑客偷家：十万人信息及特工任务外泄](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080315&idx=2&sn=69f03852d7437ca424f8d9e3b8ba7c88)
-  - [【安全圈】微软 IIS 零日漏洞遭黑客利用：无需登录即可绕过访问限制](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080315&idx=1&sn=8b83ff7c5483f9c98e7be4b38146ce81)
+  - [【安全圈】新型 TurnTag ICS 恶意软件在攻击水务设施时篡改设置](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080326&idx=3&sn=24a125179ce51ebc17bb36c8b69333cb)
+  - [【安全圈】暴露的 ransomware 服务器揭示 238 台 FortiGate 防火墙遭入侵](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080326&idx=2&sn=ae2829a5296f74863d6fb1bffb76fb81)
+  - [【安全圈】黑客通过恶意 VS Code 扩展窃取凭证，约 4300 个内部代码仓库遭窃](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080326&idx=1&sn=dd84913ed54c4ad3ac288e636f119858)
+- 极客公园
+  - [华为：2026 营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代；国际汽联：F1 需要中国车队，已有多家意向 | 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118896&idx=1&sn=fcaf3676357a70e9231d25d8a2ae1e97)
+- 网络空间安全科学学报
+  - [【特刊征稿】网络空间安全一级学科设立12周年](https://mp.weixin.qq.com/s?__biz=MzI0NjU2NDMwNQ==&mid=2247511243&idx=1&sn=18eae9f9dd8f5426fcc8990370185b83)
+- 安全行者老霍
+  - [网络攻击新时代：调查数百起AI攻击后的感悟](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487131&idx=1&sn=b2227c77315f4c18d054a919ef8acddb)
+- 谛听ditecting
+  - [谛听 | 面向工业时间序列异常检测的元自适应多尺度重构框架](https://mp.weixin.qq.com/s?__biz=MzU3MzQyOTU0Nw==&mid=2247504123&idx=1&sn=84f8341859319ed7e5edfd1bc9396b3e)
